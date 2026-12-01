@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostline Garden — Season Sprint</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e4a2f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #game {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    cursor: none;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.45);
+  }
+  #help {
+    position: fixed;
+    left: 12px;
+    bottom: 10px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="help">Frostline Garden — harvest 8 crops before the first frost · 1–5 seeds · W water · H harvest · Space end day · R restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
